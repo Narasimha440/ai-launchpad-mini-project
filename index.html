@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img class="profile-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' fill='%23111'/%3E%3Ccircle cx='48' cy='34' r='16' fill='%23f3f3f3'/%3E%3Cpath d='M18 84c5-19 17-29 30-29s25 10 30 29z' fill='%23f3f3f3'/%3E%3C/svg%3E" alt="Chatbot profile picture">
+      <div>
+        <h1>Gemini Chatbot</h1>
+          <p id="connectionStatus">Ready to chat</p>
+      </div>
+    </div>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Switch theme">☼</button>
+    </header>
+
+    <section id="chatWindow" class="chat-window" aria-live="polite">
+      <article class="message bot-message">
+        <img class="profile-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' fill='%23111'/%3E%3Ccircle cx='48' cy='34' r='16' fill='%23f3f3f3'/%3E%3Cpath d='M18 84c5-19 17-29 30-29s25 10 30 29z' fill='%23f3f3f3'/%3E%3C/svg%3E" alt="Chatbot profile picture">
+        <div class="message-content">
+          <span class="sender">Gemini</span>
+          <p>Hello. Send a message and I will answer through the Gemini API.</p>
+        </div>
+      </article>
+    </section>
+
+    <form id="chatForm" class="composer">
+      <label class="sr-only" for="messageInput">Message</label>
+      <textarea id="messageInput" rows="1" placeholder="Type a message and press Enter"></textarea>
+      <button id="submitButton" type="submit">Send</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
